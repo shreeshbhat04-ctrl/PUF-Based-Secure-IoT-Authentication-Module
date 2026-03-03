@@ -1,0 +1,8 @@
+/.venv
+/build/
+/sdkconfig
+/sdkconfig.old
+*.pyc
+__pycache__/
+tmpclaude-*
+server/crp_store.json

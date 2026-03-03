@@ -1,0 +1,93 @@
+menu "PUF Authentication Configuration"
+
+    choice PUF_AUTH_TRANSPORT
+        prompt "Communication Transport"
+        default PUF_AUTH_TRANSPORT_WIFI
+        help
+            Select the communication transport for the PUF authentication protocol.
+
+        config PUF_AUTH_TRANSPORT_WIFI
+            bool "Wi-Fi TCP"
+        config PUF_AUTH_TRANSPORT_UART
+            bool "UART"
+    endchoice
+
+    if PUF_AUTH_TRANSPORT_WIFI
+        config PUF_WIFI_SSID
+            string "WiFi SSID"
+            default "myssid"
+            help
+                WiFi network name.
+
+        config PUF_WIFI_PASSWORD
+            string "WiFi Password"
+            default "mypassword"
+            help
+                WiFi password.
+
+        config PUF_SERVER_IP
+            string "Server IP Address"
+            default "192.168.1.100"
+            help
+                IP address of the authentication server.
+
+        config PUF_SERVER_PORT
+            int "Server TCP Port"
+            default 5555
+            range 1024 65535
+            help
+                TCP port number of the authentication server.
+    endif
+
+    if PUF_AUTH_TRANSPORT_UART
+        config PUF_UART_PORT_NUM
+            int "UART port number"
+            range 0 2
+            default 1
+            help
+                UART port for communication with the server.
+
+        config PUF_UART_BAUD_RATE
+            int "UART baud rate"
+            default 115200
+            range 9600 921600
+            help
+                UART communication speed.
+
+        config PUF_UART_TX_PIN
+            int "UART TX GPIO"
+            default 17
+            range 0 48
+
+        config PUF_UART_RX_PIN
+            int "UART RX GPIO"
+            default 18
+            range 0 48
+    endif
+
+    config PUF_DEVICE_ID
+        string "Device ID (hex string, 32 chars)"
+        default "0123456789ABCDEF0123456789ABCDEF"
+        help
+            Unique device identifier as a 32-character hex string (16 bytes).
+
+    config PUF_NUM_CRP_PAIRS
+        int "Number of CRP pairs for enrollment"
+        default 16
+        range 4 32
+        help
+            Number of challenge-response pairs to generate during enrollment.
+
+    choice PUF_AUTH_MODE
+        prompt "Operation Mode"
+        default PUF_MODE_ENROLL
+        help
+            Select whether to run enrollment or authentication.
+
+        config PUF_MODE_ENROLL
+            bool "Enrollment"
+        config PUF_MODE_AUTH
+            bool "Authentication"
+    endchoice
+
+endmenu
