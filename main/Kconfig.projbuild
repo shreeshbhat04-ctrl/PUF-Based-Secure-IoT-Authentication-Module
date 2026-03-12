@@ -80,14 +80,16 @@ menu "PUF Authentication Configuration"
 
     choice PUF_AUTH_MODE
         prompt "Operation Mode"
-        default PUF_MODE_ENROLL
+        default PUF_MODE_AUTO
         help
-            Select whether to run enrollment or authentication.
+            Select whether to run enrollment, authentication, or automatic mode.
 
+        config PUF_MODE_AUTO
+            bool "Automatic (Auth -> Enroll)"
         config PUF_MODE_ENROLL
-            bool "Enrollment"
+            bool "Enrollment Only"
         config PUF_MODE_AUTH
-            bool "Authentication"
+            bool "Authentication Only"
     endchoice
 
 endmenu

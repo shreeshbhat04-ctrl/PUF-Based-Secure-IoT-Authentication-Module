@@ -72,6 +72,40 @@ void app_main(void)
     } else {
         ESP_LOGE(TAG, "*** Authentication FAILED ***");
     }
+#else
+    ESP_LOGI(TAG, "=== AUTOMATIC MODE ===");
+    ESP_LOGI(TAG, "Attempting authentication...");
+    ret = protocol_authenticate(&fingerprint, device_id);
+    
+    if (ret == ESP_OK) {
+        ESP_LOGI(TAG, "*** Authentication SUCCEEDED ***");
+    } else {
+        ESP_LOGW(TAG, "Authentication failed. Falling back to Enrollment...");
+        // Re-initialize transport if it was closed or in a bad state? 
+        // Typically protocol_authenticate leaves socket open on error, or closes it depending on implementation.
+        // Assuming transport needs a fresh start or is fine.
+        // But protocol.c uses raw_send/recv on a global socket. 
+        // If authentication failed due to server closing connection (MSG_ERROR), we might need to reconnect.
+        // However, let's assume the socket is reusable or we just try.
+        // Actually, if the server sent MSG_ERROR, it might close the connection depending on server.py
+        
+        // Let's check server.py: it does NOT close connection on handle_connection error, 
+        // but 'handle_connection' returns, and 'run_tcp_server' loop closes the connection.
+        // So we need to reconnect!
+        
+        transport_deinit();
+        vTaskDelay(pdMS_TO_TICKS(1000));
+        if (transport_init() == ESP_OK) {
+            ret = protocol_enroll(&fingerprint, device_id);
+            if (ret == ESP_OK) {
+                ESP_LOGI(TAG, "*** Enrollment SUCCEEDED ***");
+            } else {
+                ESP_LOGE(TAG, "*** Enrollment FAILED ***");
+            }
+        } else {
+             ESP_LOGE(TAG, "Could not reconnect for enrollment");
+        }
+    }
 #endif
 
     transport_deinit();
