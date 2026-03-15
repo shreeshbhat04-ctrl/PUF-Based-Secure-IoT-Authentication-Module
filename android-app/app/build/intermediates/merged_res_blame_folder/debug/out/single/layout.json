@@ -1,0 +1,22 @@
+[
+    {
+        "merged": "C:\\Users\\shree\\.gradle\\daemon\\8.5\\com.pufauth.app-mergeDebugResources-3:\\layout\\activity_dashboard.xml",
+        "source": "C:\\Users\\shree\\.gradle\\daemon\\8.5\\com.pufauth.app-main-6:\\layout\\activity_dashboard.xml"
+    },
+    {
+        "merged": "C:\\Users\\shree\\.gradle\\daemon\\8.5\\com.pufauth.app-mergeDebugResources-3:\\layout\\activity_main.xml",
+        "source": "C:\\Users\\shree\\.gradle\\daemon\\8.5\\com.pufauth.app-main-6:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\shree\\.gradle\\daemon\\8.5\\com.pufauth.app-mergeDebugResources-3:\\layout\\activity_authentication.xml",
+        "source": "C:\\Users\\shree\\.gradle\\daemon\\8.5\\com.pufauth.app-main-6:\\layout\\activity_authentication.xml"
+    },
+    {
+        "merged": "C:\\Users\\shree\\.gradle\\daemon\\8.5\\com.pufauth.app-mergeDebugResources-3:\\layout\\activity_enrollment.xml",
+        "source": "C:\\Users\\shree\\.gradle\\daemon\\8.5\\com.pufauth.app-main-6:\\layout\\activity_enrollment.xml"
+    },
+    {
+        "merged": "com.pufauth.app-mergeDebugResources-3:/layout/activity_main.xml",
+        "source": "com.pufauth.app-main-6:/layout/activity_main.xml"
+    }
+]

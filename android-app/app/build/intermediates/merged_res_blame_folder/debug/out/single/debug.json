@@ -1,0 +1,38 @@
+[
+    {
+        "merged": "C:\\Users\\shree\\.gradle\\daemon\\8.5\\com.pufauth.app-merged_res-4:\\drawable_ic_launcher_background.xml.flat",
+        "source": "C:\\Users\\shree\\.gradle\\daemon\\8.5\\com.pufauth.app-main-6:\\drawable\\ic_launcher_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\shree\\.gradle\\daemon\\8.5\\com.pufauth.app-merged_res-4:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\shree\\.gradle\\daemon\\8.5\\com.pufauth.app-main-6:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\shree\\.gradle\\daemon\\8.5\\com.pufauth.app-merged_res-4:\\layout_activity_enrollment.xml.flat",
+        "source": "C:\\Users\\shree\\.gradle\\daemon\\8.5\\com.pufauth.app-main-6:\\layout\\activity_enrollment.xml"
+    },
+    {
+        "merged": "C:\\Users\\shree\\.gradle\\daemon\\8.5\\com.pufauth.app-merged_res-4:\\xml_network_security_config.xml.flat",
+        "source": "C:\\Users\\shree\\.gradle\\daemon\\8.5\\com.pufauth.app-main-6:\\xml\\network_security_config.xml"
+    },
+    {
+        "merged": "C:\\Users\\shree\\.gradle\\daemon\\8.5\\com.pufauth.app-merged_res-4:\\mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "C:\\Users\\shree\\.gradle\\daemon\\8.5\\com.pufauth.app-main-6:\\mipmap-anydpi-v26\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\shree\\.gradle\\daemon\\8.5\\com.pufauth.app-merged_res-4:\\drawable_ic_launcher_foreground.xml.flat",
+        "source": "C:\\Users\\shree\\.gradle\\daemon\\8.5\\com.pufauth.app-main-6:\\drawable\\ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "C:\\Users\\shree\\.gradle\\daemon\\8.5\\com.pufauth.app-merged_res-4:\\layout_activity_dashboard.xml.flat",
+        "source": "C:\\Users\\shree\\.gradle\\daemon\\8.5\\com.pufauth.app-main-6:\\layout\\activity_dashboard.xml"
+    },
+    {
+        "merged": "C:\\Users\\shree\\.gradle\\daemon\\8.5\\com.pufauth.app-merged_res-4:\\layout_activity_authentication.xml.flat",
+        "source": "C:\\Users\\shree\\.gradle\\daemon\\8.5\\com.pufauth.app-main-6:\\layout\\activity_authentication.xml"
+    },
+    {
+        "merged": "com.pufauth.app-merged_res-4:/layout_activity_main.xml.flat",
+        "source": "com.pufauth.app-main-6:/layout/activity_main.xml"
+    }
+]
